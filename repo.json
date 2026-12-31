@@ -1,0 +1,17 @@
+{
+ "name": "WeChat Tweaks",
+ "description": "微信插件",
+ "packages": [
+  {
+   "id": "com.me.wechat.antirevoke",
+   "name": "微信防撤回",
+   "version": "1.0",
+   "author": "me",
+   "description": "拦截撤回处理，保留已收到的消息。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/com.me.wechat.antirevoke-1.0.json",
+   "sha256": "21859f93f95f557f5d4a68b74cf9674a61871a38bb0d477d6d04abb0f233f80c"
+  }
+ ]
+}

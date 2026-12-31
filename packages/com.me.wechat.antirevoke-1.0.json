@@ -1,0 +1,11 @@
+{
+ "id": "com.me.wechat.antirevoke",
+ "name": "微信防撤回",
+ "version": "1.0",
+ "author": "me",
+ "description": "拦截撤回处理，保留已收到的消息。",
+ "section": "Apps",
+ "app": "com.tencent.xin",
+ "prefs": [],
+ "script": "// 微信防撤回。always() 在所有线程都生效（hook() 只管主线程），所以这里用 always。\n// 方法名会随微信版本变化；日志里的 \"does not exist\" 表示当前版本没有这个方法。\n[\n  [\"MessageRevokeMgr\", \"onRevokeMsg:\"],\n  [\"MessageBatchRevokeMgr\", \"onRevokeMsg:\"],\n  [\"MessageRevokeMgr\", \"replaceRevokedMsg:\"],\n  [\"MessageRevokeMgr\", \"batchReplaceRevokedMsg:\"],\n  [\"CMessageMgr\", \"onRevokeMsg:\"],          // 旧版微信\n].forEach(([name, sel]) => always(name, sel, 0));\nlog(\"anti-revoke loaded\");\n"
+}
