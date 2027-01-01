@@ -7,4 +7,4 @@
 
 ## 包含插件
 
-- 微信增强 3.0（`com.me.wechat.antirevoke`）：防撤回、撤回标签、撤回记录、微信设置内开关、iMessage 玻璃气泡、圆形头像。
+- 微信增强 3.1（`com.me.wechat.antirevoke`）：防撤回、撤回标签、撤回记录、诊断复制、微信设置内开关、iMessage 玻璃气泡、圆形头像。
