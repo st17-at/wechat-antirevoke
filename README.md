@@ -7,4 +7,4 @@
 
 ## 包含插件
 
-- 微信增强 2.0（`com.me.wechat.antirevoke`）：防撤回、撤回标签、微信设置内开关。
+- 微信增强 2.1（`com.me.wechat.antirevoke`）：防撤回、撤回标签、撤回记录查看与清空、微信设置内开关。
