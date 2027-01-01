@@ -19,7 +19,13 @@ jobs:
         run: |
           base64 -d build/override44.js.b64 > build/override44.js
           base64 -d tools/build_package44.py.b64 > tools/build_package44.py
+      - name: Download base 4.0 package
+        run: |
+          curl -fsSL -o build/base40.json https://raw.githubusercontent.com/st17-at/wechat-antirevoke/a0e730331fbf64d72d147c85413075c3fc41dc81/packages/com.me.wechat.antirevoke-4.0.json
+          python3 -c "import json;d=json.load(open('build/base40.json'));print('base',d['version'],len(d['script']))"
       - name: Build package
+        env:
+          BASE_FILE: build/base40.json
         run: python3 tools/build_package44.py
       - name: Check generated script
         run: node --check out/script.js
