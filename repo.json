@@ -5,13 +5,13 @@
   {
    "id": "com.me.wechat.antirevoke",
    "name": "微信增强",
-   "version": "3.3",
+   "version": "4.0",
    "author": "me",
    "description": "防撤回、撤回标签、微信设置内开关。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/com.me.wechat.antirevoke-3.3.json",
-   "sha256": "224e8be56735ad064622b696c5835e194f57427a42c2dd3e99d7f5356e1d8fac"
+   "file": "packages/com.me.wechat.antirevoke-4.0.json",
+   "sha256": "002c918bed21597c15f4159dc02a4653178873ff3d094fa8f827cde7c914ee42"
   }
  ]
 }
