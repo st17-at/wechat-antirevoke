@@ -1,0 +1,50 @@
+name: Build and publish WeChat tweak
+on:
+  push:
+    paths:
+      - 'build/**'
+      - 'tools/**'
+      - '.github/workflows/build.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Decode build sources
+        run: |
+          base64 -d build/override44.js.b64 > build/override44.js
+          base64 -d tools/build_package44.py.b64 > tools/build_package44.py
+      - name: Build package
+        run: python3 tools/build_package44.py
+      - name: Check generated script
+        run: node --check out/script.js
+      - name: Publish gh-pages
+        run: |
+          set -e
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin gh-pages
+          rm -rf /tmp/pages
+          git worktree add -B gh-pages-deploy /tmp/pages origin/gh-pages
+          rm -f /tmp/pages/packages/*.json
+          cp out/repo.json out/index.html /tmp/pages/
+          cp out/packages/*.json /tmp/pages/packages/
+          touch /tmp/pages/.nojekyll
+          git -C /tmp/pages add -A
+          git -C /tmp/pages commit -m "Publish WeChat tweak 4.4"
+          git -C /tmp/pages push origin HEAD:gh-pages
+      - name: Sync main
+        run: |
+          set -e
+          cp out/repo.json repo.json
+          cp out/index.html index.html
+          rm -f packages/*.json
+          cp out/packages/*.json packages/
+          git add repo.json index.html packages
+          git commit -m "Sync WeChat tweak 4.4 [skip ci]" || true
+          git push
