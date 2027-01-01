@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>微信增强 4.1 · WeChat Tweaks 源</title>
+<title>微信增强 4.2 · WeChat Tweaks 源</title>
 <style>
 :root{--bg:#f2f2f7;--card:#fff;--text:#1c1c1e;--sub:#6c6c70;--acc:#0a84ff;--line:rgba(60,60,67,.15);--ok:#34c759}
 @media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f2f2f7;--sub:#98989d;--line:rgba(120,120,128,.36)}}
@@ -49,14 +49,14 @@ footer{text-align:center;color:var(--sub);font-size:12px;margin-top:28px}
 <div class="wrap">
 <header>
   <h1>微信增强 <span style="color:var(--acc)">WeChat Tweaks</span></h1>
-  <div class="sub">微信插件源 · 版本 4.1 · 作者 me</div>
+  <div class="sub">微信插件源 · 版本 4.2 · 作者 me</div>
   <div class="badges"><span class="badge">com.me.wechat.antirevoke</span><span class="badge">com.tencent.xin</span><span class="badge">AltStore / SideStore / jinsb</span></div>
 </header>
 
 <section class="card">
   <h2>介绍</h2>
   <p class="desc" style="font-size:14px">微信增强是一个微信（com.tencent.xin）插件：在微信设置页顶部加一个「微信增强设置 ›」入口，集中管理防撤回、撤回标签、玻璃气泡、圆形头像、壁纸等；同时把 jinsb-zh 里常用的微信功能（去广告、朋友圈原图、语音转发、防拉群、消息时间、滑动返回、语音转文字、Duo 玻璃、Cask 滚动、密友、圆角红字、步数等）整合进同一个包，重复功能只保留一套。类名依赖微信版本，未在真机逐项验证，可在诊断里导出日志。</p>
-  <div class="kv"><span>包名</span><span>com.me.wechat.antirevoke · v4.1</span></div>
+  <div class="kv"><span>包名</span><span>com.me.wechat.antirevoke · v4.2</span></div>
   <div class="kv"><span>适配 App</span><span>com.tencent.xin（微信）</span></div>
   <div class="kv"><span>主设置入口</span><span>微信 → 我 → 设置 → 微信增强设置 ›</span></div>
   <div class="kv"><span>扩展开关</span><span>jinsb → 插件 → 微信增强 → 设置</span></div>
@@ -66,7 +66,7 @@ footer{text-align:center;color:var(--sub);font-size:12px;margin-top:28px}
   <h2>添加到源 / 安装</h2>
   <ol class="steps">
     <li>复制下面的源地址，在 AltStore / SideStore / jinsb 里「添加源」。</li>
-    <li>安装「微信增强」4.1，注入到微信。</li>
+    <li>安装「微信增强」4.2，注入到微信。</li>
     <li>打开微信 → 我 → 设置 → 顶部「微信增强设置 ›」打开需要的功能。</li>
     <li>扩展功能（去广告、朋友圈原图、语音转发等）在 jinsb 插件设置页里各自有开关。</li>
   </ol>
@@ -94,7 +94,7 @@ footer{text-align:center;color:var(--sub);font-size:12px;margin-top:28px}
 </section>
 <section class="card" data-mod="adblock"><h3>去广告</h3><p class="desc">公众号、朋友圈、视频号与开屏广告拦截。</p><div class="rows"></div></section><section class="card" data-mod="moments"><h3>朋友圈原图</h3><p class="desc">朋友圈发图多出“从相册选择（原图）”，相册里有“原图”勾选框，发图不压缩（视频不支持）。</p><div class="rows"></div></section><section class="card" data-mod="voicefwd"><h3>语音转发</h3><p class="desc">长按语音消息多出“转发”，发给好友/群后可播放。</p><div class="rows"></div></section><section class="card" data-mod="antigroup"><h3>防拉群</h3><p class="desc">被拉进群后自动退出（秒退），可选同时清空该群聊天记录。</p><div class="rows"></div></section><section class="card" data-mod="msgtime"><h3>消息时间</h3><p class="desc">在聊天中每条消息的头像下方或上方显示 HH:MM:SS。</p><div class="rows"></div></section><section class="card" data-mod="swipeback"><h3>滑动返回</h3><p class="desc">屏幕左/右边缘滑动都能返回上一页；朋友圈右边缘有透明窄条。</p><div class="rows"></div></section><section class="card" data-mod="helper"><h3>微信助手</h3><p class="desc">语音自动转文字、快速搜索网络表情、快捷发送图片/表情、表情面板长按备注。</p><div class="rows"></div></section><section class="card" data-mod="duo"><h3>Duo玻璃</h3><p class="desc">Duo 液态玻璃界面、大标题导航栏、Duo 样式搜索（来自 WeChat Lite）。</p><div class="rows"></div></section><section class="card" data-mod="ipad"><h3>iPad模式</h3><p class="desc">iPad 模式扫码登录伪装（默认关，需退出登录后注入才生效，慎用）。</p><div class="rows"></div></section><section class="card" data-mod="cask"><h3>Cask滚动</h3><p class="desc">微信列表滚动动画，9 种样式，时长可调（来自 Cask 3）。</p><div class="rows"></div></section><section class="card" data-mod="miyou"><h3>密友</h3><p class="desc">密友隐藏（名单内昵称在列表隐藏，首页搜索框输入密码解锁）、发现页净化。</p><div class="rows"></div></section><section class="card" data-mod="lite"><h3>圆角红字</h3><p class="desc">全局圆角（气泡/列表卡片）+ 自己发送的文字变红；重复功能默认关。</p><div class="rows"></div></section><section class="card" data-mod="jq"><h3>步数</h3><p class="desc">运动步数修改、朋友圈转发、语音转发、设置页入口（来自 JQ 微信增强）。</p><div class="rows"></div></section>
 
-<footer>WeChat Tweaks · 微信插件源 · <a class="acc" href="repo.json">repo.json</a> · <a class="acc" href="packages/com.me.wechat.antirevoke-4.1.json">插件包 4.1</a></footer>
+<footer>WeChat Tweaks · 微信插件源 · <a class="acc" href="repo.json">repo.json</a> · <a class="acc" href="packages/com.me.wechat.antirevoke-4.2.json">插件包 4.2</a></footer>
 </div>
 <div class="toast" id="toast"></div>
 <script>
