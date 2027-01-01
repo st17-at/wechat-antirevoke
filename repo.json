@@ -5,13 +5,13 @@
   {
    "id": "com.me.wechat.antirevoke",
    "name": "微信增强",
-   "version": "4.2",
+   "version": "4.3",
    "author": "me",
-   "description": "微信增强：防撤回、撤回标签、撤回记录、玻璃气泡、圆形头像、壁纸透明度与模糊、去广告、朋友圈原图、语音转发、防拉群、消息时间、左右滑动返回、语音转文字、表情搜索、Duo 液态玻璃、大标题导航、iPad 模式、Cask 滚动动画、密友隐藏、发现页净化、全局圆角、红字等。",
+   "description": "微信增强 4.3：微信内「设置 → 微信增强设置」+ jinsb 插件设置页双入口，开关两边同步。包含防撤回与“已撤回”标签、撤回记录、iMessage 玻璃气泡（长消息单气泡）、圆形头像、壁纸（透明度/模糊可调），以及去广告、朋友圈原图、语音转发、防拉群、消息时间、左右滑动返回、语音转文字、表情搜索、Duo 液态玻璃、大标题导航、iPad 模式、Cask 滚动动画、密友隐藏、发现页净化、全局圆角、红字、步数等。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/com.me.wechat.antirevoke-4.2.json",
-   "sha256": "36379ecc2d06246b024cb72c06e505804c9587795710777aa72b6ce2b2c92efb"
+   "file": "packages/com.me.wechat.antirevoke-4.3.json",
+   "sha256": "8dfa7e1f5c17e5e20ed364997160f8306c34b18154d40d22f64a0f7dad433dcb"
   }
  ]
 }
