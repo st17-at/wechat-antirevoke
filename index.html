@@ -1,9 +1,9 @@
-<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>微信增强 5.5</title>
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>微信增强 5.6</title>
 <body style="font:15px/1.7 -apple-system,sans-serif;max-width:640px;margin:auto;padding:20px">
-<h1>微信增强 5.5</h1><p>防撤回与撤回记录（主线程通知捕获，驻留引擎可用）、玻璃气泡（长短消息统一玻璃高光）、圆形头像、壁纸（首页/按钮底下已清底）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（JQ 真机链路）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。改模块开关后需重新注入。</p>
+<h1>微信增强 5.6</h1><p>防撤回与撤回记录（主线程通知捕获，驻留引擎可用）、玻璃气泡（长短消息统一玻璃高光）、圆形头像、壁纸（首页/按钮底下已清底）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（JQ 真机链路）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。改模块开关后需重新注入。</p>
 <h2>安装</h2><ol><li>在 jinsb 的 Sources 页添加本页网址</li><li>安装后到 Apps 页给微信注入</li><li>更新后彻底关闭微信，重新注入</li></ol>
 <p>设置：jinsb 插件设置页；微信内「我 → 设置 → 微信增强设置」可改主要开关。改动微信可能导致账号受限。</p>
-<h2>5.5 更新</h2><ul>
+<h2>5.6 更新（修复注入闪退）</h2><ul>
 <li>撤回记录改走主线程通知（CMessageMgr MainThreadNotifyToExt:），jinsb 驻留引擎下也能记录；记录带原消息内容（本地库补全），自己撤回 15 秒放行窗口</li>
 <li>长消息气泡和短消息一样用玻璃高光（统一渲染路径，效果拿不到时自动补半透明着色）</li>
 <li>壁纸：修复更换/清除不生效和挡页面的问题（去掉垫层铺图，改背景重绘钩子+清底）；浅深色互相回退</li>
