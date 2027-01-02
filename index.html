@@ -1,13 +1,13 @@
-<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>微信增强 5.3</title>
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>微信增强 5.4</title>
 <body style="font:15px/1.7 -apple-system,sans-serif;max-width:640px;margin:auto;padding:20px">
-<h1>微信增强 5.3</h1><p>防撤回与撤回记录（主线程通知捕获，驻留引擎可用）、玻璃气泡（长短消息统一玻璃高光）、圆形头像、壁纸（首页/按钮底下已清底）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（JQ 真机链路）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。改模块开关后需重新注入。</p>
+<h1>微信增强 5.4</h1><p>防撤回与撤回记录（主线程通知捕获，驻留引擎可用）、玻璃气泡（长短消息统一玻璃高光）、圆形头像、壁纸（首页/按钮底下已清底）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（JQ 真机链路）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。改模块开关后需重新注入。</p>
 <h2>安装</h2><ol><li>在 jinsb 的 Sources 页添加本页网址</li><li>安装后到 Apps 页给微信注入</li><li>更新后彻底关闭微信，重新注入</li></ol>
 <p>设置：jinsb 插件设置页；微信内「我 → 设置 → 微信增强设置」可改主要开关。改动微信可能导致账号受限。</p>
-<h2>5.3 更新</h2><ul>
+<h2>5.4 更新（8.0.81 砸壳包核实）</h2><ul>
 <li>撤回记录改走主线程通知（CMessageMgr MainThreadNotifyToExt:），jinsb 驻留引擎下也能记录；记录带原消息内容（本地库补全），自己撤回 15 秒放行窗口</li>
 <li>长消息气泡和短消息一样用玻璃高光（统一渲染路径，效果拿不到时自动补半透明着色）</li>
-<li>壁纸浅/深色互相回退（只设过一套壁纸时切系统深浅色不再白底）；首页、通讯录搜索框、朋友圈清底；图片丢失时弹提示</li>
-<li>语音转发 JQ 真机链路 + 菜单「收藏→转发」改名 + 日志环（复制诊断可带出最近 60 条）（onFavorite 捕获 → 原生选人 → GenForward + ForwardMsg:ToContact:Scene: 发送）</li>
+<li>壁纸：微信刷新首页背景后立即重刷（钩 updateMainFrameBackground/didChangeBackground 等）；首页垫层直接铺图，微信重刷也盖不住；浅深色互相回退</li>
+<li>语音转发：钩点全部经 8.0.81 砸壳包核实（onFavorite/onForward/SessionSelectView/ForwardMsgUtil）；新增确认页关闭触发（pageSheetDidClose:isManualTrigger:）（onFavorite 捕获 → 原生选人 → GenForward + ForwardMsg:ToContact:Scene: 发送）</li>
 <li>新增微信步数修改模块（WCDeviceStepObject / UploadDeviceStepReq 的 m7StepCount、hkStepCount，移植 JQ 3.4.31 钩点，支持每日随机浮动）</li>
 <li>补回屏幕常亮 / 微信单独深色 / 护眼暖光实现（此前开关在但没有实现）</li>
 </ul>
