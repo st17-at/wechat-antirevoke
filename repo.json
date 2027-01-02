@@ -5,13 +5,13 @@
   {
    "id": "com.me.wechat.antirevoke",
    "name": "微信增强",
-   "version": "5.7",
+   "version": "5.9",
    "author": "me",
    "description": "防撤回与撤回记录（主线程通知捕获，驻留引擎可用）、玻璃气泡（长短消息统一）、圆形头像、壁纸（透明度/模糊，首页容器已清底）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（JQ 真机链路）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。改模块开关后需重新注入。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/com.me.wechat.antirevoke-5.7.json",
-   "sha256": "58e67d529c269801b8e415abce2bb96234a3e622d364b6dc8f6bbc9aea5f70fc"
+   "file": "packages/com.me.wechat.antirevoke-5.9.json",
+   "sha256": "224ac550365ec4083bb25546788827f102f8b8948d41f0d7028ebf63dd9ca06c"
   }
  ]
 }
