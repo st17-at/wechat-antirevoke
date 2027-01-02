@@ -1,6 +1,14 @@
-<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>微信增强 5.1</title>
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>微信增强 5.2</title>
 <body style="font:15px/1.7 -apple-system,sans-serif;max-width:640px;margin:auto;padding:20px">
-<h1>微信增强 5.1</h1><p>防撤回与撤回记录、玻璃气泡、圆形头像、壁纸（透明度/模糊）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字。模块默认关闭，多数未真机验证。</p>
+<h1>微信增强 5.2</h1><p>防撤回与撤回记录（主线程通知捕获，驻留引擎可用）、玻璃气泡（长短消息统一玻璃高光）、圆形头像、壁纸（首页/按钮底下已清底）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（JQ 真机链路）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。改模块开关后需重新注入。</p>
 <h2>安装</h2><ol><li>在 jinsb 的 Sources 页添加本页网址</li><li>安装后到 Apps 页给微信注入</li><li>更新后彻底关闭微信，重新注入</li></ol>
 <p>设置：jinsb 插件设置页；微信内「我 → 设置 → 微信增强设置」可改主要开关。改动微信可能导致账号受限。</p>
-<h2>设置项</h2><ul><li>防撤回（默认开）</li><li>已撤回标签（默认开）</li><li>玻璃气泡（默认开）</li><li>圆形头像（默认开）</li><li>屏幕常亮（默认关）</li><li>微信单独深色（默认关）</li><li>护眼暖光（默认关）</li><li>壁纸不透明度</li><li>壁纸模糊</li><li>去广告（默认关）</li><li>网页与小程序广告（默认开）</li><li>品牌广告（默认开）</li><li>朋友圈广告数据（默认开）</li><li>视频号广告（默认开）</li><li>开屏广告（默认开）</li><li>广告链接拦截（默认关）</li><li>屏蔽环境检测（风控风险）（默认关）</li><li>网页调试（默认关）</li><li>朋友圈原图（默认关）</li><li>启用（默认开）</li><li>总是发原图（默认关）</li><li>语音转发（默认关）</li><li>启用（默认开）</li><li>防拉群（默认关）</li><li>启用（默认开）</li><li>退群时删除记录（默认关）</li><li>消息时间（默认关）</li><li>显示时间（默认开）</li><li>位置</li><li>左滑返回（默认关）</li><li>启用（默认开）</li><li>右边缘左滑返回（默认开）</li><li>官方液态玻璃界面（默认关）</li><li>液态玻璃（默认开）</li><li>大标题（默认开）</li><li>新版搜索（默认开）</li><li>iPad 模式（有风险）（默认关）</li><li>启用（默认开）</li><li>列表滚动动画（默认关）</li><li>动画</li><li>时长(毫秒)</li><li>仅滚动时（默认开）</li><li>密友与发现页净化（默认关）</li><li>密友隐藏（默认关）</li><li>密友昵称（逗号分隔）</li><li>解锁词</li><li>发现页净化（默认关）</li><li>圆角、红字、朋友圈去广告补充（默认关）</li><li>朋友圈去广告补充（默认关）</li><li>全局圆角（默认关）</li><li>圆角大小</li><li>自己的文字标红（默认关）</li></ul></body></html>
+<h2>5.2 更新</h2><ul>
+<li>撤回记录改走主线程通知（CMessageMgr MainThreadNotifyToExt:），jinsb 驻留引擎下也能记录；记录带原消息内容（本地库补全），自己撤回 15 秒放行窗口</li>
+<li>长消息气泡和短消息一样用玻璃高光（统一渲染路径，效果拿不到时自动补半透明着色）</li>
+<li>壁纸首页生效：清掉首页表格内外容器（MMUIHookView 等）的背景；按钮底下的残留背景一并清除</li>
+<li>语音转发按 com.jq.wechatstep 3.4.31 真机验证链路重写（onFavorite 捕获 → 原生选人 → GenForward + ForwardMsg:ToContact:Scene: 发送）</li>
+<li>新增微信步数修改模块（WCDeviceStepObject / UploadDeviceStepReq 的 m7StepCount、hkStepCount，移植 JQ 3.4.31 钩点，支持每日随机浮动）</li>
+<li>补回屏幕常亮 / 微信单独深色 / 护眼暖光实现（此前开关在但没有实现）</li>
+</ul>
+<h2>设置项</h2><ul><li>防撤回（默认开）</li><li>已撤回标签（默认开）</li><li>玻璃气泡（默认开）</li><li>圆形头像（默认开）</li><li>屏幕常亮（默认关）</li><li>微信单独深色（默认关）</li><li>护眼暖光（默认关）</li><li>壁纸不透明度</li><li>壁纸模糊</li><li>去广告（默认关）</li><li>朋友圈原图（默认关）</li><li>语音转发（默认关，启用后长按语音点转发）</li><li>防拉群（默认关）</li><li>消息时间（默认关）</li><li>左滑返回（默认关）</li><li>官方液态玻璃界面（默认关）</li><li>iPad 模式（有风险）（默认关）</li><li>列表滚动动画（默认关）</li><li>密友与发现页净化（默认关）</li><li>圆角、红字、朋友圈去广告补充（默认关）</li><li>微信步数修改（默认开，30000 步，浮动 0）</li></ul></body></html>
