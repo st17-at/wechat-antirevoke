@@ -1,17 +1,17 @@
 {
  "name": "WeChat Tweaks",
- "description": "微信增强 5.6：防撤回与撤回记录、玻璃气泡、壁纸、护眼与深色，以及去广告、原图、语音转发、微信步数修改等扩展模块",
+ "description": "微信增强 5.2：防撤回与撤回记录、玻璃气泡、壁纸、圆形头像、护眼与深色，以及去广告、原图、语音转发、微信步数修改等扩展模块",
  "packages": [
   {
    "id": "com.me.wechat.antirevoke",
    "name": "微信增强",
-   "version": "5.6",
+   "version": "5.7",
    "author": "me",
-   "description": "防撤回与撤回记录（8.0.81 砸壳包核实）、玻璃气泡、圆形头像、壁纸（背景重绘钩子、浅深色回退）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（新选人页适配+拦截点直接取联系人重发）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。",
+   "description": "防撤回与撤回记录（主线程通知捕获，驻留引擎可用）、玻璃气泡（长短消息统一）、圆形头像、壁纸（透明度/模糊，首页容器已清底）、护眼与深色；扩展模块：去广告、朋友圈原图、语音转发（JQ 真机链路）、防拉群、消息时间、左滑返回、液态玻璃界面、iPad 模式、滚动动画、密友、圆角红字、微信步数修改。改模块开关后需重新注入。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/com.me.wechat.antirevoke-5.6.json",
-   "sha256": "0f83cbdc2e8c991e2f4b2aa4f0ecfed3031b02fdc5ab39c694ff2a6bc88ad2f9"
+   "file": "packages/com.me.wechat.antirevoke-5.7.json",
+   "sha256": "58e67d529c269801b8e415abce2bb96234a3e622d364b6dc8f6bbc9aea5f70fc"
   }
  ]
 }
